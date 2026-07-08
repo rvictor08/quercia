@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lanchonete do Quercia 2 | Hambúrgueres Artesanais em Campinas</title>
+<meta name="description" content="Hambúrgueres artesanais, churrasco na baguete, porções generosas e muito sabor no Jardim Santa Mônica, Campinas-SP. Peça agora pelo WhatsApp.">
+<meta name="keywords" content="hamburgueria campinas, lanchonete jardim santa monica, hamburguer artesanal campinas, x-egg, churrasco na baguete">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Lanchonete do Quercia 2 | Hambúrgueres Artesanais em Campinas">
+<meta property="og:description" content="Os lanches mais caprichados do Jardim Santa Mônica. Hambúrgueres artesanais, baguetes, porções generosas e muito sabor desde sempre.">
+<meta property="og:locale" content="pt_BR">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://lanchonetedoquercia2.com.br/">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Lanchonete do Quercia 2",
+  "servesCuisine": ["Hamburgueria", "Lanches", "Porções"],
+  "priceRange": "R$20-R$40",
+  "telephone": "+5519974161113",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Antônio Cunha Abreu, 561",
+    "addressLocality": "Campinas",
+    "addressRegion": "SP",
+    "postalCode": "13082-145",
+    "addressCountry": "BR"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "100"
+  },
+  "openingHours": "Mo-Su 18:00-00:00"
+}
+</script>
+<style>
+:root{
+  --preto:#0b0a09;
+  --grafite:#17130f;
+  --grafite-2:#1f1a14;
+  --madeira:#2b1d12;
+  --ember:#b8420f;
+  --ember-2:#e2591a;
+  --mostarda:#dba03f;
+  --creme:#f4ecd8;
+  --creme-dim:#c9c0ac;
+  --serif:'Fraunces', serif;
+  --sans:'Manrope', sans-serif;
+  --mono:'Space Mono', monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;background:var(--preto);}
+body{
+  background:var(--preto);
+  color:var(--creme);
+  font-family:var(--sans);
+  overflow-x:hidden;
+  cursor:none;
+}
+@media (max-width:860px), (hover:none){
+  body{cursor:auto;}
+  #cursor-dot, #cursor-ring{display:none;}
+}
+a{color:inherit;text-decoration:none;}
+img,svg{display:block;max-width:100%;}
+.container{max-width:1180px;margin:0 auto;padding:0 32px;}
+.eyebrow{
+  font-family:var(--mono);
+  font-size:12px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--mostarda);
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+}
+.eyebrow::before{content:"";width:24px;height:1px;background:var(--mostarda);}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-0.01em;color:var(--creme);}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--mostarda);color:var(--preto);padding:10px 16px;z-index:999;}
+.skip-link:focus{left:16px;top:16px;}
+:focus-visible{outline:2px solid var(--mostarda);outline-offset:3px;}
+
+/* cursor */
+#cursor-dot,#cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:9999;border-radius:50%;}
+#cursor-dot{width:6px;height:6px;background:var(--ember-2);transform:translate(-50%,-50%);}
+#cursor-ring{width:34px;height:34px;border:1px solid rgba(244,236,216,.45);transform:translate(-50%,-50%);transition:width .25s ease,height .25s ease,border-color .25s ease,background .25s ease;}
+#cursor-ring.hover{width:64px;height:64px;background:rgba(184,66,15,.15);border-color:var(--ember-2);}
+
+/* nav */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:500;
+  padding:22px 0;
+  background:linear-gradient(to bottom, rgba(11,10,9,.9), transparent);
+  transition:background .4s ease, padding .4s ease;
+}
+header.scrolled{background:rgba(11,10,9,.86);backdrop-filter:blur(10px);padding:14px 0;border-bottom:1px solid rgba(244,236,216,.08);}
+nav{display:flex;align-items:center;justify-content:space-between;}
+.logo{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:-.02em;display:inline-flex;align-items:center;}
+.logo em{font-style:italic;color:var(--ember-2);}
+.logo img{display:block;height:54px;width:auto;}
+.logo.logo-footer img{height:64px;}
+.nav-links{display:flex;gap:34px;font-size:14px;font-weight:500;}
+.nav-links a{position:relative;padding:4px 0;}
+.nav-links a::after{content:"";position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--mostarda);transition:width .3s ease;}
+.nav-links a:hover::after{width:100%;}
+.nav-cta{
+  font-family:var(--mono);font-size:12px;letter-spacing:.05em;
+  background:var(--ember);color:var(--creme);
+  padding:11px 20px;border-radius:2px;border:1px solid var(--ember);
+  transition:background .3s ease, transform .2s ease;
+}
+.nav-cta:hover{background:var(--ember-2);transform:translateY(-2px);}
+@media (max-width:860px){.nav-links{display:none;}}
+
+/* hero */
+.hero{
+  position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;
+  background:var(--preto);
+  overflow:hidden;
+}
+.hero-slider{position:absolute;inset:0;z-index:0;overflow:hidden;cursor:grab;touch-action:pan-y;}
+.hero-slider.dragging{cursor:grabbing;}
+.hero-slider-track{display:flex;width:100%;height:100%;will-change:transform;}
+.hero-slider-track.snap{transition:transform .5s cubic-bezier(.4,0,.2,1);}
+.hero-slider-track picture{display:block;flex:0 0 100%;width:100%;height:100%;}
+.hero-bg{position:relative;width:100%;height:100%;object-fit:cover;object-position:center 30%;transform:scale(1.06);-webkit-user-drag:none;user-select:none;}
+.hero-slider-dots{position:absolute;bottom:38px;left:50%;transform:translateX(-50%);z-index:3;display:flex;gap:10px;}
+.hero-slider-dots button{width:8px;height:8px;border-radius:50%;border:1px solid rgba(244,236,216,.55);background:transparent;padding:0;cursor:pointer;transition:background .25s ease,width .25s ease;}
+.hero-slider-dots button.active{background:var(--mostarda);border-color:var(--mostarda);width:22px;border-radius:4px;}
+.hero-slider-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid rgba(244,236,216,.3);background:rgba(11,10,9,.4);color:var(--creme);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .25s ease,border-color .25s ease;backdrop-filter:blur(4px);}
+.hero-slider-arrow:hover{background:rgba(184,66,15,.55);border-color:var(--ember-2);}
+.hero-slider-arrow.prev{left:24px;}
+.hero-slider-arrow.next{right:24px;}
+@media (max-width:860px){.hero-slider-arrow{width:36px;height:36px;}.hero-slider-arrow.prev{left:12px;}.hero-slider-arrow.next{right:12px;}}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:1;
+  background:
+    linear-gradient(180deg, rgba(11,10,9,.75) 0%, rgba(11,10,9,.55) 35%, rgba(11,10,9,.88) 100%),
+    linear-gradient(90deg, rgba(11,10,9,.92) 0%, rgba(11,10,9,.35) 55%, rgba(11,10,9,.75) 100%);
+  pointer-events:none;
+}
+.hero-content{position:relative;z-index:2;max-width:900px;padding:0 32px;margin:0 auto;text-align:left;}
+.hero h1{font-size:clamp(40px,7vw,84px);line-height:1.02;margin-bottom:26px;}
+.hero h1 .line{display:block;overflow:hidden;}
+.hero h1 .line span{display:inline-block;}
+.hero h1 .accent{font-style:italic;color:var(--mostarda);}
+.hero p.sub{font-size:18px;color:var(--creme-dim);max-width:520px;line-height:1.6;margin-bottom:40px;font-weight:400;}
+.hero-actions{display:flex;gap:18px;flex-wrap:wrap;}
+.btn{
+  font-family:var(--sans);font-weight:700;font-size:14px;
+  padding:16px 30px;border-radius:2px;display:inline-flex;align-items:center;gap:10px;
+  transition:transform .25s ease, background .25s ease, color .25s ease, box-shadow .25s ease;
+  letter-spacing:.01em;
+}
+.btn-primary{background:var(--ember);color:var(--creme);border:1px solid var(--ember);}
+.btn-primary:hover{background:var(--ember-2);transform:translateY(-3px);box-shadow:0 12px 30px -10px rgba(226,89,26,.5);}
+.btn-outline{border:1px solid rgba(244,236,216,.35);color:var(--creme);}
+.btn-outline:hover{border-color:var(--mostarda);color:var(--mostarda);transform:translateY(-3px);}
+.scroll-cue{position:absolute;bottom:38px;left:32px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.15em;color:var(--creme-dim);}
+.scroll-cue .line{width:1px;height:40px;background:linear-gradient(to bottom, var(--mostarda), transparent);animation:scrollLine 2s ease-in-out infinite;}
+@keyframes scrollLine{0%{transform:scaleY(0);transform-origin:top;}50%{transform:scaleY(1);transform-origin:top;}51%{transform-origin:bottom;}100%{transform:scaleY(0);transform-origin:bottom;}}
+
+/* grill divider */
+.grill-divider{width:100%;overflow:hidden;line-height:0;}
+.grill-divider svg{width:100%;height:60px;display:block;}
+.grill-divider path{stroke:var(--ember);stroke-width:2;fill:none;opacity:.55;}
+
+/* section basics */
+section{position:relative;padding:130px 0;}
+.section-head{max-width:640px;margin-bottom:60px;}
+.section-head h2{font-size:clamp(30px,4vw,46px);margin-top:18px;}
+.reveal{opacity:0;transform:translateY(40px);}
+
+/* historia */
+.historia{background:var(--grafite);}
+.historia-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;}
+.historia-text p{font-size:16px;line-height:1.85;color:var(--creme-dim);margin-bottom:18px;max-width:480px;}
+.historia-text p strong{color:var(--creme);font-weight:700;}
+.photo-plate{
+  position:relative;aspect-ratio:4/5;border-radius:3px;overflow:hidden;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(226,89,26,.35), transparent 55%),
+    radial-gradient(circle at 75% 75%, rgba(219,160,63,.22), transparent 50%),
+    linear-gradient(160deg, var(--madeira), #0e0a06 80%);
+}
+.photo-plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.photo-plate::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(14,10,6,0) 55%, rgba(14,10,6,.85) 100%);}
+.photo-plate .steam{position:absolute;bottom:-10%;width:2px;background:linear-gradient(to top, rgba(244,236,216,.5), transparent);opacity:.4;filter:blur(1px);z-index:1;}
+.photo-plate .tag{position:absolute;bottom:18px;left:18px;font-family:var(--mono);font-size:11px;color:var(--creme-dim);letter-spacing:.05em;z-index:2;}
+@media (max-width:860px){.historia-grid{grid-template-columns:1fr;}}
+
+/* cardapio */
+.cardapio{background:var(--preto);}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+.card{
+  background:var(--grafite);border:1px solid rgba(244,236,216,.06);border-radius:4px;overflow:hidden;
+  transition:transform .4s cubic-bezier(.2,.8,.2,1), border-color .4s ease;
+}
+.card:hover{transform:translateY(-8px);border-color:rgba(219,160,63,.35);}
+.card-photo{aspect-ratio:5/4;position:relative;overflow:hidden;}
+.card-photo .fill{position:absolute;inset:0;transition:transform .7s cubic-bezier(.2,.8,.2,1);}
+.card:hover .card-photo .fill{transform:scale(1.08);}
+.card-body{padding:24px;}
+.card-body h3{font-size:20px;margin-bottom:8px;}
+.card-body p{font-size:14px;color:var(--creme-dim);line-height:1.6;margin-bottom:16px;}
+.card-price{font-family:var(--mono);font-size:15px;color:var(--mostarda);}
+@media (max-width:960px){.card-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.card-grid{grid-template-columns:1fr;}}
+
+/* cardapio completo */
+.cardapio-completo{background:var(--grafite);padding-bottom:170px;}
+.cat-block{margin-bottom:56px;}
+.cat-title{
+  font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--mostarda);border-bottom:1px solid rgba(244,236,216,.12);padding-bottom:14px;margin-bottom:22px;
+}
+.menu-item{
+  display:flex;align-items:center;gap:20px;padding:18px 0;border-bottom:1px solid rgba(244,236,216,.06);
+}
+.item-photo{
+  width:72px;height:72px;border-radius:4px;flex-shrink:0;
+  background:radial-gradient(circle at 35% 30%, rgba(226,89,26,.4), transparent 60%), linear-gradient(160deg,var(--madeira),#0e0a06 85%);
+}
+.item-info{flex:1;min-width:0;}
+.item-info .name{font-family:var(--serif);font-size:17px;color:var(--creme);margin-bottom:4px;}
+.item-info .desc{font-size:13px;color:var(--creme-dim);line-height:1.5;}
+.item-price{font-family:var(--mono);font-size:14px;color:var(--mostarda);width:100px;text-align:right;flex-shrink:0;}
+.qty-stepper{display:flex;align-items:center;gap:0;border:1px solid rgba(244,236,216,.2);border-radius:2px;flex-shrink:0;}
+.qty-stepper button{
+  width:32px;height:32px;background:transparent;border:none;color:var(--creme);font-size:16px;cursor:pointer;
+  font-family:var(--mono);transition:background .2s ease,color .2s ease;
+}
+.qty-stepper button:hover{background:var(--ember);color:var(--creme);}
+.qty-stepper span{width:28px;text-align:center;font-family:var(--mono);font-size:14px;}
+@media (max-width:700px){
+  .menu-item{flex-wrap:wrap;}
+  .item-photo{display:none;}
+  .item-price{order:3;width:auto;}
+  .qty-stepper{order:4;}
+}
+
+.order-bar{
+  position:fixed;bottom:0;left:0;right:0;z-index:400;
+  background:rgba(23,19,15,.97);backdrop-filter:blur(10px);border-top:1px solid rgba(244,236,216,.1);
+  transform:translateY(100%);transition:transform .4s ease;
+}
+.order-bar.visible{transform:translateY(0);}
+.order-bar-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 32px;flex-wrap:wrap;gap:14px;}
+#orderSummary{font-size:14px;color:var(--creme-dim);}
+.order-total{font-family:var(--mono);font-size:16px;color:var(--creme);}
+
+/* galeria */
+.galeria{background:var(--grafite);}
+.gal-grid{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:110px;gap:14px;}
+.gal-item{border-radius:3px;overflow:hidden;cursor:pointer;position:relative;}
+.gal-item .fill{position:absolute;inset:0;transition:transform .6s ease, filter .6s ease;}
+.gal-item:hover .fill{transform:scale(1.06);filter:brightness(1.1);}
+.g1{grid-column:span 3;grid-row:span 3;}
+.g2{grid-column:span 3;grid-row:span 2;}
+.g3{grid-column:span 2;grid-row:span 2;}
+.g4{grid-column:span 2;grid-row:span 3;}
+.g5{grid-column:span 2;grid-row:span 2;}
+@media (max-width:860px){
+  .gal-grid{grid-template-columns:repeat(2,1fr);}
+  .g1,.g2,.g3,.g4,.g5{grid-column:span 2;grid-row:span 2;}
+}
+#lightbox{position:fixed;inset:0;background:rgba(11,10,9,.94);z-index:1000;display:none;align-items:center;justify-content:center;}
+#lightbox.open{display:flex;}
+#lightbox .box{width:min(700px,86vw);aspect-ratio:4/3;border-radius:4px;}
+#lightbox .close{position:absolute;top:28px;right:36px;font-family:var(--mono);font-size:13px;color:var(--creme);border:1px solid rgba(244,236,216,.3);padding:8px 16px;}
+
+/* depoimentos */
+.depoimentos{background:var(--preto);text-align:center;}
+.rating-badge{display:inline-flex;align-items:center;gap:10px;margin-bottom:50px;font-family:var(--mono);font-size:14px;color:var(--creme-dim);}
+.stars{color:var(--mostarda);font-size:18px;letter-spacing:2px;}
+.testi-track{display:flex;gap:26px;overflow:hidden;}
+.testi{
+  min-width:340px;flex:1;background:var(--grafite);border:1px solid rgba(244,236,216,.07);
+  border-radius:4px;padding:34px;text-align:left;
+}
+.testi .stars{display:block;margin-bottom:16px;}
+.testi p{font-size:16px;line-height:1.6;color:var(--creme);font-family:var(--serif);font-style:italic;margin-bottom:18px;}
+.testi span{font-family:var(--mono);font-size:12px;color:var(--creme-dim);}
+@media (max-width:860px){.testi-track{flex-direction:column;}.testi{min-width:auto;}}
+
+/* localizacao */
+.localizacao{background:var(--grafite);}
+.loc-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:stretch;}
+.loc-info p{font-size:16px;color:var(--creme-dim);margin-bottom:10px;line-height:1.6;}
+.loc-info .addr{font-family:var(--serif);font-size:22px;color:var(--creme);margin:20px 0;}
+.loc-info .btn-primary{margin-top:24px;}
+.map-wrap{border-radius:4px;overflow:hidden;min-height:360px;filter:grayscale(.3) contrast(1.1);border:1px solid rgba(244,236,216,.1);}
+.map-wrap iframe{width:100%;height:100%;min-height:360px;border:0;}
+@media (max-width:860px){.loc-grid{grid-template-columns:1fr;}}
+
+/* horario */
+.horario{background:var(--preto);}
+.hor-wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:40px;padding:50px;background:var(--grafite);border-radius:4px;border:1px solid rgba(244,236,216,.06);}
+.status{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:14px;}
+.dot{width:10px;height:10px;border-radius:50%;background:#5fae6a;box-shadow:0 0 0 0 rgba(95,174,106,.6);animation:pulse 1.8s ease-out infinite;}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(95,174,106,.5);}70%{box-shadow:0 0 0 12px rgba(95,174,106,0);}100%{box-shadow:0 0 0 0 rgba(95,174,106,0);}}
+.hor-list{font-family:var(--sans);font-size:15px;color:var(--creme-dim);}
+.hor-list strong{color:var(--creme);}
+
+/* cta final */
+.cta-final{
+  min-height:70vh;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:
+    radial-gradient(ellipse at 50% 30%, rgba(184,66,15,.22), transparent 60%),
+    linear-gradient(180deg, var(--preto), #100c08);
+  border-top:1px solid rgba(244,236,216,.06);
+}
+.cta-final h2{font-size:clamp(32px,5.5vw,58px);max-width:820px;margin-bottom:36px;line-height:1.1;}
+.cta-final .accent{color:var(--mostarda);font-style:italic;}
+
+/* footer */
+footer{background:var(--preto);border-top:1px solid rgba(244,236,216,.06);padding:60px 0 90px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px;}
+.foot-grid h4{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--mostarda);margin-bottom:16px;text-transform:uppercase;}
+.foot-grid p, .foot-grid a{font-size:14px;color:var(--creme-dim);display:block;margin-bottom:10px;}
+.foot-grid a:hover{color:var(--creme);}
+.foot-bottom{border-top:1px solid rgba(244,236,216,.06);padding-top:24px;font-size:12px;color:var(--creme-dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:var(--mono);}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;}}
+
+/* whatsapp float */
+.wa-float{
+  position:fixed;bottom:26px;right:26px;z-index:600;
+  width:60px;height:60px;border-radius:50%;background:var(--ember);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 30px -8px rgba(184,66,15,.6);
+  transition:transform .3s ease, background .3s ease;
+}
+.wa-float:hover{transform:scale(1.08);background:var(--ember-2);}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;transition:none !important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Pular para o conteúdo</a>
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<header id="siteHeader">
+  <nav class="container">
+    <a href="#home" class="logo"><img src="assets/logo.png" alt="Lanchonete do Quércia 2"></a>
+    <div class="nav-links">
+      <a href="#historia">Nossa história</a>
+      <a href="#cardapio-completo">Cardápio</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#localizacao">Localização</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/5519974161113?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">PEDIR NO WHATSAPP</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home">
+  <div class="hero-slider" id="heroSlider">
+    <div class="hero-slider-track snap" id="heroSliderTrack">
+      <picture>
+        <source media="(max-width:860px)" srcset="assets/banner-1-mobile.jpg">
+        <img class="hero-bg" src="assets/banner-1.png" alt="Banner Lanchonete do Quércia: hambúrguer de duas carnes e x-tudo com bacon" fetchpriority="high" draggable="false">
+      </picture>
+      <picture>
+        <source media="(max-width:860px)" srcset="assets/banner-2-mobile.jpg">
+        <img class="hero-bg" src="assets/banner-2.png" alt="Banner Lanchonete do Quércia: churrasco na baguete e cheeseburguer artesanal" draggable="false">
+      </picture>
+    </div>
+    <button type="button" class="hero-slider-arrow prev" id="heroPrev" aria-label="Banner anterior">&#10094;</button>
+    <button type="button" class="hero-slider-arrow next" id="heroNext" aria-label="Próximo banner">&#10095;</button>
+    <div class="hero-slider-dots" id="heroSliderDots"></div>
+  </div>
+  <div class="hero-content">
+    <p class="eyebrow reveal">Hamburgueria · Jardim Santa Mônica</p>
+    <h1>
+      <span class="line"><span>Os lanches mais</span></span>
+      <span class="line"><span>caprichados do <span class="accent">bairro</span>.</span></span>
+    </h1>
+    <p class="sub reveal">Hambúrgueres artesanais, baguetes, porções generosas e muito sabor desde sempre. Feito na chapa, com carinho, do jeito que o Jardim Santa Mônica gosta.</p>
+    <div class="hero-actions reveal">
+      <a class="btn btn-primary" href="#cardapio">Ver Cardápio</a>
+      <a class="btn btn-outline" href="https://wa.me/5519974161113?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>role</span><span class="line"></span></div>
+</section>
+
+<div class="grill-divider"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path id="grillPath" d="M0,30 Q150,10 300,30 T600,30 T900,30 T1200,30"/></svg></div>
+
+<section class="historia" id="historia">
+  <div class="container historia-grid">
+    <div class="historia-text">
+      <p class="eyebrow reveal">Desde sempre no bairro</p>
+      <h2 class="reveal" style="margin:18px 0 26px;font-size:clamp(28px,4vw,42px);">Uma história contada na chapa</h2>
+      <p class="reveal">Tudo começou com uma ideia simples: fazer o <strong>hambúrguer artesanal</strong> que a gente mesmo ia querer comer no fim do dia. Pão quentinho, carne suculenta, recheio generoso — sem pressa, sem atalho.</p>
+      <p class="reveal">Hoje, além dos hambúrgueres, viramos parada certa para <strong>churrasco na baguete</strong>, porções pra dividir e aquele atendimento de quem já conhece seu pedido de cor. Ambiente familiar, mesa cheia, sabor de casa.</p>
+      <p class="reveal">Cada lanche sai da chapa do jeito que devia: caprichado, generoso e feito para matar a fome de verdade.</p>
+    </div>
+    <div class="photo-plate reveal">
+      <picture>
+        <source media="(max-width:860px)" srcset="assets/historia-mobile.jpg">
+        <img src="assets/historia.jpg" alt="Hambúrguer artesanal da chapa e placa Lanchonete do Quércia desde 2012" draggable="false">
+      </picture>
+      <div class="steam" style="left:30%;height:70%;animation:steamUp 4s ease-in-out infinite;"></div>
+      <div class="steam" style="left:55%;height:55%;animation:steamUp 5s ease-in-out infinite .8s;"></div>
+      <div class="steam" style="left:70%;height:65%;animation:steamUp 4.5s ease-in-out infinite 1.6s;"></div>
+      <span class="tag">chapa quente · jardim santa mônica</span>
+    </div>
+  </div>
+</section>
+
+<div class="grill-divider" style="background:var(--grafite);"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 Q150,50 300,30 T600,30 T900,30 T1200,30"/></svg></div>
+
+<section class="cardapio" id="cardapio">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Direto da chapa</p>
+      <h2 class="reveal">Destaques do cardápio</h2>
+    </div>
+    <div class="card-grid" id="cardGrid"></div>
+  </div>
+</section>
+
+<div class="grill-divider" style="background:var(--preto);"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 Q150,10 300,30 T600,30 T900,30 T1200,30"/></svg></div>
+
+<section class="cardapio-completo" id="cardapio-completo">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Cardápio completo</p>
+      <h2 class="reveal">Monte seu pedido</h2>
+      <p class="reveal" style="color:var(--creme-dim);font-size:15px;margin-top:14px;max-width:560px;">Escolha os itens, ajuste as quantidades e envie o pedido pronto direto pelo WhatsApp da loja.</p>
+    </div>
+    <div id="menuCategorias"></div>
+  </div>
+</section>
+
+<div class="order-bar" id="orderBar">
+  <div class="container order-bar-inner">
+    <span id="orderSummary">Nenhum item selecionado</span>
+    <div style="display:flex;align-items:center;gap:18px;">
+      <span id="orderTotal" class="order-total"></span>
+      <a href="#" id="sendOrderBtn" class="btn btn-primary" style="opacity:.4;pointer-events:none;">Enviar pedido no WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<section class="galeria" id="galeria">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Um gostinho antes de vir</p>
+      <h2 class="reveal">Galeria</h2>
+    </div>
+    <div class="gal-grid" id="galGrid"></div>
+  </div>
+</section>
+<div id="lightbox"><button class="close" id="lbClose">FECHAR ✕</button><div class="box" id="lbBox"></div></div>
+
+<section class="depoimentos" id="depoimentos">
+  <div class="container">
+    <div class="section-head" style="margin:0 auto 20px;text-align:center;">
+      <p class="eyebrow reveal" style="justify-content:center;">O que dizem por aí</p>
+      <h2 class="reveal">Nossos clientes contam</h2>
+    </div>
+    <div class="rating-badge reveal"><span class="stars">★★★★★</span> 4,5 · mais de 100 avaliações</div>
+    <div class="testi-track">
+      <div class="testi reveal"><span class="stars">★★★★★</span><p>"Lanches caprichados e produtos de qualidade."</p><span>— cliente Quercia 2</span></div>
+      <div class="testi reveal"><span class="stars">★★★★★</span><p>"Boas porções, dá pra dividir e ainda sobra."</p><span>— cliente Quercia 2</span></div>
+      <div class="testi reveal"><span class="stars">★★★★★</span><p>"Ótimo atendimento, sempre com um sorriso."</p><span>— cliente Quercia 2</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="localizacao" id="localizacao">
+  <div class="container loc-grid">
+    <div class="loc-info">
+      <p class="eyebrow reveal">Onde estamos</p>
+      <h2 class="reveal" style="margin:18px 0;font-size:clamp(28px,4vw,40px);">Vem pra chapa</h2>
+      <p class="addr reveal">Rua Antônio Cunha Abreu, 561<br>Jardim Santa Mônica — Campinas/SP<br>CEP 13082-145</p>
+      <p class="reveal">📞 (19) 97416-1113</p>
+      <a class="btn btn-primary reveal" href="https://www.google.com/maps/dir/?api=1&destination=Rua+Ant%C3%B4nio+Cunha+Abreu,+561,+Jardim+Santa+M%C3%B4nica,+Campinas-SP,+13082-145" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+    <div class="map-wrap reveal">
+      <iframe title="Mapa Lanchonete do Quercia 2" src="https://www.google.com/maps?q=Rua+Ant%C3%B4nio+Cunha+Abreu,+561,+Jardim+Santa+M%C3%B4nica,+Campinas-SP,+13082-145&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="horario" id="horario">
+  <div class="container">
+    <div class="hor-wrap reveal">
+      <div class="status"><span class="dot"></span> ABERTO AGORA</div>
+      <div class="hor-list">Todos os dias · <strong>18h às 00h</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div>
+    <p class="eyebrow reveal" style="justify-content:center;">Chapa quente esperando</p>
+    <h2 class="reveal" style="margin-top:20px;">Seu próximo <span class="accent">hambúrguer</span><br>está esperando.</h2>
+    <a class="btn btn-primary reveal" href="https://wa.me/5519974161113?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir agora pelo WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#home" class="logo logo-footer"><img src="assets/logo.png" alt="Lanchonete do Quércia 2"></a>
+        <p style="margin-top:14px;max-width:280px;">Hambúrgueres artesanais e porções generosas no Jardim Santa Mônica, Campinas.</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="tel:+5519974161113">(19) 97416-1113</a>
+        <a href="https://wa.me/5519974161113" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#" rel="noopener">Instagram</a>
+      </div>
+      <div>
+        <h4>Endereço</h4>
+        <p>Rua Antônio Cunha Abreu, 561<br>Jardim Santa Mônica<br>Campinas-SP · 13082-145</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Lanchonete do Quercia 2. Todos os direitos reservados.</span>
+      <span>feito com carinho na chapa</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5519974161113?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Pedir no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.07-1.32A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.2 14.2c-.22.62-1.28 1.18-1.77 1.24-.45.06-1.02.08-1.65-.1-.38-.11-.87-.28-1.5-.55-2.64-1.14-4.36-3.8-4.5-3.98-.13-.18-1.08-1.43-1.08-2.73 0-1.3.68-1.93.92-2.2.24-.26.53-.33.7-.33h.5c.16 0 .38-.02.58.45.22.53.75 1.83.82 1.96.07.13.11.29.02.47-.09.18-.14.29-.28.44-.14.16-.29.35-.42.47-.14.13-.28.28-.12.55.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.13.43.11.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.22.6-.13.24.09 1.53.72 1.79.85.27.13.44.2.5.31.07.11.07.65-.15 1.27z" fill="#f4ecd8"/></svg>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+
+/* cursor */
+if (window.matchMedia('(hover:hover)').matches){
+  const dot=document.getElementById('cursor-dot'), ring=document.getElementById('cursor-ring');
+  window.addEventListener('mousemove', e=>{
+    gsap.to(dot,{x:e.clientX,y:e.clientY,duration:.05});
+    gsap.to(ring,{x:e.clientX,y:e.clientY,duration:.35,ease:'power3.out'});
+  });
+  document.querySelectorAll('a,button').forEach(el=>{
+    el.addEventListener('mouseenter',()=>ring.classList.add('hover'));
+    el.addEventListener('mouseleave',()=>ring.classList.remove('hover'));
+  });
+}
+
+/* header scroll state */
+const header=document.getElementById('siteHeader');
+addEventListener('scroll',()=>header.classList.toggle('scrolled', scrollY>40));
+
+/* hero banner slider — drag / swipe / dots / arrows / autoplay */
+(function(){
+  const slider=document.getElementById('heroSlider');
+  const track=document.getElementById('heroSliderTrack');
+  const dotsWrap=document.getElementById('heroSliderDots');
+  const slides=Array.from(track.children);
+  const prevBtn=document.getElementById('heroPrev');
+  const nextBtn=document.getElementById('heroNext');
+  const total=slides.length;
+  let index=0, startX=0, currentX=0, dragging=false, sliderWidth=slider.offsetWidth, autoplayTimer=null;
+
+  slides.forEach((_,i)=>{
+    const b=document.createElement('button');
+    b.type='button';
+    b.setAttribute('aria-label','Ir para o banner '+(i+1));
+    if(i===0) b.classList.add('active');
+    b.addEventListener('click',()=>goTo(i));
+    dotsWrap.appendChild(b);
+  });
+  const dots=Array.from(dotsWrap.children);
+
+  function update(withSnap){
+    track.classList.toggle('snap',!!withSnap);
+    track.style.transform=`translateX(${-index*sliderWidth}px)`;
+    dots.forEach((d,i)=>d.classList.toggle('active',i===index));
+  }
+  function goTo(i){
+    index=(i+total)%total;
+    update(true);
+    restartAutoplay();
+  }
+  function next(){ goTo(index+1); }
+  function prev(){ goTo(index-1); }
+
+  nextBtn.addEventListener('click',next);
+  prevBtn.addEventListener('click',prev);
+
+  function restartAutoplay(){
+    clearInterval(autoplayTimer);
+    autoplayTimer=setInterval(next,6000);
+  }
+
+  addEventListener('resize',()=>{ sliderWidth=slider.offsetWidth; update(false); });
+
+  function pointerDown(x){
+    dragging=true; startX=x; currentX=x;
+    slider.classList.add('dragging');
+    track.classList.remove('snap');
+    clearInterval(autoplayTimer);
+  }
+  function pointerMove(x){
+    if(!dragging) return;
+    currentX=x;
+    const delta=currentX-startX;
+    track.style.transform=`translateX(${-index*sliderWidth+delta}px)`;
+  }
+  function pointerUp(){
+    if(!dragging) return;
+    dragging=false;
+    slider.classList.remove('dragging');
+    const delta=currentX-startX;
+    if(Math.abs(delta)>sliderWidth*0.15){
+      delta<0 ? next() : prev();
+    } else {
+      update(true);
+      restartAutoplay();
+    }
+  }
+
+  slider.addEventListener('mousedown',e=>{ pointerDown(e.clientX); e.preventDefault(); });
+  addEventListener('mousemove',e=>pointerMove(e.clientX));
+  addEventListener('mouseup',pointerUp);
+  slider.addEventListener('touchstart',e=>pointerDown(e.touches[0].clientX),{passive:true});
+  slider.addEventListener('touchmove',e=>pointerMove(e.touches[0].clientX),{passive:true});
+  slider.addEventListener('touchend',pointerUp);
+  slider.addEventListener('dragstart',e=>e.preventDefault());
+
+  update(false);
+  restartAutoplay();
+})();
+
+/* hero text reveal */
+gsap.set('.hero h1 .line span',{y:'110%',opacity:0});
+gsap.to('.hero h1 .line span',{y:0,opacity:1,duration:1.1,stagger:.14,ease:'power4.out',delay:.15});
+gsap.to('.hero .reveal',{opacity:1,y:0,duration:1,delay:.7,stagger:.12,ease:'power3.out'});
+
+/* grill divider draw */
+document.querySelectorAll('.grill-divider path').forEach(p=>{
+  const len=p.getTotalLength();
+  p.style.strokeDasharray=len; p.style.strokeDashoffset=len;
+  gsap.to(p,{strokeDashoffset:0,duration:1.6,ease:'power2.out',
+    scrollTrigger:{trigger:p,start:'top 85%'}});
+});
+
+/* generic scroll reveal */
+gsap.utils.toArray('section:not(.hero) .reveal').forEach(el=>{
+  gsap.fromTo(el,{opacity:0,y:36},{opacity:1,y:0,duration:.9,ease:'power3.out',
+    scrollTrigger:{trigger:el,start:'top 88%'}});
+});
+
+/* menu data */
+const menu=[
+  {name:'Hambúrguer Artesanal', desc:'Blend da casa, queijo derretido e molho especial no pão macio.', price:'a partir de R$ 24', hue:'radial-gradient(circle at 30% 20%, rgba(226,89,26,.5), transparent 55%), linear-gradient(160deg, #2b1d12, #120c07)'},
+  {name:'Churrasco na Baguete', desc:'Carne grelhada na brasa, recheio generoso, baguete crocante.', price:'a partir de R$ 26', hue:'radial-gradient(circle at 70% 30%, rgba(219,160,63,.45), transparent 55%), linear-gradient(160deg, #2b1d12, #120c07)'},
+  {name:'Batata do Chefão', desc:'Porção generosa, crocante por fora, macia por dentro.', price:'a partir de R$ 22', hue:'radial-gradient(circle at 50% 60%, rgba(219,160,63,.5), transparent 55%), linear-gradient(160deg, #2b1d12, #120c07)'},
+  {name:'X-Egg', desc:'Clássico que nunca falha: queijo, ovo e capricho de sempre.', price:'a partir de R$ 20', hue:'radial-gradient(circle at 40% 40%, rgba(226,89,26,.45), transparent 55%), linear-gradient(160deg, #2b1d12, #120c07)'},
+  {name:'Calabresa Acebolada', desc:'Calabresa suculenta com cebola caramelizada na medida certa.', price:'a partir de R$ 23', hue:'radial-gradient(circle at 60% 25%, rgba(184,66,15,.5), transparent 55%), linear-gradient(160deg, #2b1d12, #120c07)'},
+  {name:'Frango à Passarinho', desc:'Fritinho, temperado e crocante — daqueles de beliscar sem parar.', price:'a partir de R$ 25', hue:'radial-gradient(circle at 35% 65%, rgba(219,160,63,.45), transparent 55%), linear-gradient(160deg, #2b1d12, #120c07)'},
+  {name:'Combos', desc:'Lanche, porção e bebida no combo pensado pra matar a fome.', price:'a partir de R$ 35', hue:'radial-gradient(circle at 55% 45%, rgba(226,89,26,.4), transparent 55%), linear-gradient(160deg, #2b1d12, #120c07)'}
+];
+document.getElementById('cardGrid').innerHTML = menu.map(m=>`
+  <div class="card reveal">
+    <div class="card-photo"><div class="fill" style="background:${m.hue}"></div></div>
+    <div class="card-body">
+      <h3>${m.name}</h3>
+      <p>${m.desc}</p>
+      <span class="card-price">${m.price}</span>
+    </div>
+  </div>`).join('');
+
+/* ===== cardápio completo + carrinho ===== */
+const fullMenu=[
+  {cat:'Hambúrgueres de chapa (grelhado)', items:[
+    {id:'101',name:'101 · Burguer',desc:'Hambúrguer, queijo, alface e tomate.',price:22},
+    {id:'102',name:'102 · Egg',desc:'Hambúrguer, queijo, ovo, alface e tomate.',price:24},
+    {id:'103',name:'103 · Bacon',desc:'Hambúrguer, queijo, bacon, alface e tomate.',price:25},
+    {id:'104',name:'104 · X-Tudo',desc:'Hambúrguer, queijo, ovo, bacon, alface, tomate e milho.',price:32},
+    {id:'105',name:'105 · Animal',desc:'Hambúrguer, queijo, presunto, bacon, ovo, calabresa, alface, tomate e milho.',price:34},
+    {id:'106',name:'106 · Especial',desc:'Hambúrguer, queijo, presunto, ovo, bacon, calabresa e milho.',price:32},
+    {id:'107',name:'107 · Cheddar',desc:'Hambúrguer, queijo, cheddar, bacon e milho.',price:30}
+  ]},
+  {cat:'Hambúrgueres de costela gourmet (200g grelhado)', items:[
+    {id:'108',name:'108 · Burguer',desc:'Hambúrguer de costela, queijo, alface e tomate.',price:34},
+    {id:'109',name:'109 · Egg',desc:'Hambúrguer de costela, queijo, ovo, alface e tomate.',price:35},
+    {id:'110',name:'110 · Bacon',desc:'Hambúrguer de costela, queijo, bacon, alface e tomate.',price:36},
+    {id:'111',name:'111 · X-Tudo',desc:'Hambúrguer de costela, queijo, ovo, bacon, alface, tomate e milho.',price:38}
+  ]},
+  {cat:'Baguetes e especialidades (baguete é opcional)', items:[
+    {id:'fm1',name:'Filé Mignon',desc:'Filé mignon grelhado, queijo e acompanhamentos, no pão ou na baguete.',price:32},
+    {id:'pic1',name:'À Picanha',desc:'Picanha grelhada, queijo e acompanhamentos, no pão ou na baguete.',price:36},
+    {id:'ffr1',name:'Filé de Frango',desc:'Filé de frango grelhado, queijo e acompanhamentos, no pão ou na baguete.',price:28},
+    {id:'cal1',name:'Tradicional Calabresa Assada',desc:'Calabresa assada na brasa, queijo e acompanhamentos.',price:26},
+    {id:'lin1',name:'Linguiça Perdigão na Brasa',desc:'Linguiça grelhada na brasa, servida no pão ou na baguete.',price:26}
+  ]},
+  {cat:'Porções', items:[
+    {id:'p1',name:'Contra-filé acebolado',desc:'Porção generosa para compartilhar.',price:52},
+    {id:'p2',name:'Contra-filé do Chefe',desc:'Receita especial da casa.',price:55},
+    {id:'p3',name:'Filé Mignon acebolado',desc:'Porção generosa para compartilhar.',price:60},
+    {id:'p4',name:'Picanha acebolada',desc:'Porção generosa para compartilhar.',price:65},
+    {id:'p5',name:'Calabresa acebolada',desc:'Porção generosa para compartilhar.',price:39},
+    {id:'p6',name:'Frango à passarinho',desc:'Fritinho, temperado e crocante.',price:34},
+    {id:'p7',name:'Costelinha com mandioca',desc:'Porção generosa para compartilhar.',price:30},
+    {id:'p8',name:'Mandioca',desc:'Porção de mandioca frita.',price:15},
+    {id:'p9',name:'Mista frango',desc:'Porção mista de frango.',price:30},
+    {id:'p10',name:'Batata simples',desc:'Porção de batata frita.',price:22},
+    {id:'p11',name:'Batata especial',desc:'Batata frita com tempero especial da casa.',price:24},
+    {id:'p12',name:'Batata, cheddar e bacon',desc:'Batata frita coberta com cheddar e bacon.',price:30},
+    {id:'p13',name:'Batata do Chefão',desc:'A maior porção da casa, coberta e generosa.',price:41}
+  ]},
+  {cat:'Sucos e bebidas', items:[
+    {id:'b1',name:'Suco de frutas',desc:'Copo.',price:10},
+    {id:'b2',name:'Laranja (jarra)',desc:'Jarra de suco de laranja natural.',price:12},
+    {id:'b3',name:'Refrigerante lata',desc:'Diversos sabores.',price:5},
+    {id:'b4',name:'Água sem gás',desc:'Garrafa.',price:3},
+    {id:'b5',name:'Brahma/Skol extra',desc:'Long neck.',price:6},
+    {id:'b6',name:'Brahma/Skol latão',desc:'473ml.',price:8},
+    {id:'b7',name:'Heineken 600ml',desc:'Garrafa.',price:15},
+    {id:'b8',name:'Refrigerante 2 litros',desc:'Coca, Fanta uva/laranja ou Sprite.',price:12}
+  ]},
+  {cat:'Adicionais', items:[
+    {id:'a1',name:'Cheddar',desc:'Porção adicional.',price:7},
+    {id:'a2',name:'Bacon',desc:'Porção adicional.',price:8},
+    {id:'a3',name:'Hambúrguer',desc:'Unidade adicional.',price:7},
+    {id:'a4',name:'Filé de frango',desc:'Porção adicional.',price:10},
+    {id:'a5',name:'Ovo',desc:'Unidade adicional.',price:2},
+    {id:'a6',name:'Milho',desc:'Porção adicional.',price:3},
+    {id:'a7',name:'Cebola roxa',desc:'Porção adicional.',price:2}
+  ]}
+];
+
+const cart={};
+const menuCatWrap=document.getElementById('menuCategorias');
+menuCatWrap.innerHTML=fullMenu.map(cat=>`
+  <div class="cat-block reveal">
+    <div class="cat-title">${cat.cat}</div>
+    ${cat.items.map(it=>`
+      <div class="menu-item" data-id="${it.id}">
+        <div class="item-photo" aria-hidden="true"></div>
+        <div class="item-info">
+          <div class="name">${it.name}</div>
+          <div class="desc">${it.desc}</div>
+        </div>
+        <div class="item-price">R$ ${it.price.toFixed(2).replace('.',',')}</div>
+        <div class="qty-stepper">
+          <button type="button" data-action="minus" aria-label="Diminuir quantidade">−</button>
+          <span data-qty>0</span>
+          <button type="button" data-action="plus" aria-label="Aumentar quantidade">+</button>
+        </div>
+      </div>
+    `).join('')}
+  </div>
+`).join('');
+
+const allItems={};
+fullMenu.forEach(cat=>cat.items.forEach(it=>allItems[it.id]=it));
+
+const fmtBRL=v=>'R$ '+v.toFixed(2).replace('.',',');
+
+function updateOrderBar(){
+  const bar=document.getElementById('orderBar');
+  const ids=Object.keys(cart).filter(id=>cart[id]>0);
+  const summaryEl=document.getElementById('orderSummary');
+  const totalEl=document.getElementById('orderTotal');
+  const sendBtn=document.getElementById('sendOrderBtn');
+  if(ids.length===0){
+    bar.classList.remove('visible');
+    sendBtn.style.opacity=.4; sendBtn.style.pointerEvents='none';
+    return;
+  }
+  bar.classList.add('visible');
+  const totalItens=ids.reduce((s,id)=>s+cart[id],0);
+  const total=ids.reduce((s,id)=>s+cart[id]*allItems[id].price,0);
+  summaryEl.textContent=`${totalItens} ${totalItens===1?'item':'itens'} selecionado${totalItens===1?'':'s'}`;
+  totalEl.textContent='Total: '+fmtBRL(total);
+  sendBtn.style.opacity=1; sendBtn.style.pointerEvents='auto';
+
+  let msg='Olá! Gostaria de fazer o seguinte pedido:%0A%0A';
+  ids.forEach(id=>{
+    const it=allItems[id];
+    msg+=`${cart[id]}x ${it.name} - ${fmtBRL(it.price*cart[id])}%0A`;
+  });
+  msg+=`%0ATotal: ${fmtBRL(total)}`;
+  sendBtn.href=`https://wa.me/5519974161113?text=${msg}`;
+}
+
+menuCatWrap.addEventListener('click',e=>{
+  const btn=e.target.closest('button[data-action]'); if(!btn) return;
+  const row=btn.closest('.menu-item'); const id=row.dataset.id;
+  const cur=cart[id]||0;
+  const next=btn.dataset.action==='plus'?cur+1:Math.max(0,cur-1);
+  cart[id]=next;
+  row.querySelector('[data-qty]').textContent=next;
+  updateOrderBar();
+});
+
+gsap.utils.toArray('.cat-block').forEach(el=>{
+  gsap.fromTo(el,{opacity:0,y:30},{opacity:1,y:0,duration:.8,ease:'power3.out',
+    scrollTrigger:{trigger:el,start:'top 90%'}});
+});
+
+/* gallery */
+const galShapes=['g1','g2','g3','g4','g5','g3'];
+const galHues=[
+  'radial-gradient(circle at 30% 30%, rgba(226,89,26,.5), transparent 60%), linear-gradient(160deg,#2b1d12,#100b06)',
+  'radial-gradient(circle at 70% 40%, rgba(219,160,63,.5), transparent 60%), linear-gradient(160deg,#2b1d12,#100b06)',
+  'radial-gradient(circle at 50% 60%, rgba(184,66,15,.5), transparent 60%), linear-gradient(160deg,#2b1d12,#100b06)',
+  'radial-gradient(circle at 40% 20%, rgba(226,89,26,.45), transparent 60%), linear-gradient(160deg,#2b1d12,#100b06)',
+  'radial-gradient(circle at 60% 70%, rgba(219,160,63,.4), transparent 60%), linear-gradient(160deg,#2b1d12,#100b06)',
+  'radial-gradient(circle at 45% 45%, rgba(184,66,15,.4), transparent 60%), linear-gradient(160deg,#2b1d12,#100b06)'
+];
+document.getElementById('galGrid').innerHTML = galShapes.map((cls,i)=>`
+  <div class="gal-item ${cls} reveal" data-i="${i}"><div class="fill" style="background:${galHues[i]}"></div></div>
+`).join('');
+gsap.utils.toArray('.gal-item').forEach(el=>{
+  gsap.fromTo(el,{opacity:0,scale:.92},{opacity:1,scale:1,duration:.8,ease:'power3.out',
+    scrollTrigger:{trigger:el,start:'top 92%'}});
+});
+const lb=document.getElementById('lightbox'), lbBox=document.getElementById('lbBox');
+document.getElementById('galGrid').addEventListener('click',e=>{
+  const item=e.target.closest('.gal-item'); if(!item) return;
+  lbBox.style.background=galHues[item.dataset.i];
+  lb.classList.add('open');
+});
+document.getElementById('lbClose').addEventListener('click',()=>lb.classList.remove('open'));
+lb.addEventListener('click',e=>{ if(e.target===lb) lb.classList.remove('open'); });
+</script>
+<style>
+@keyframes steamUp{0%{opacity:0;transform:translateY(0);}50%{opacity:.5;}100%{opacity:0;transform:translateY(-40px);}}
+</style>
+</body>
+</html>
