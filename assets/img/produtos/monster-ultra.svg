@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 480" width="300" height="480" role="img" aria-label="ENERGÉTICO">
+
+  <defs>
+    <linearGradient id="g29" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9EA2A6" stop-opacity=".95"/>
+      <stop offset="18%" stop-color="#FAFBFC" stop-opacity=".85"/>
+      <stop offset="45%" stop-color="#E4E6E8"/>
+      <stop offset="78%" stop-color="#9EA2A6" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lb29" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity=".35"/>
+      <stop offset="35%" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="au29" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2DDAA"/>
+      <stop offset="50%" stop-color="#C9A96A"/>
+      <stop offset="100%" stop-color="#8A6A3F"/>
+    </linearGradient>
+    <linearGradient id="pr29" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7E8286"/>
+      <stop offset="30%" stop-color="#E8EAEC"/>
+      <stop offset="60%" stop-color="#B9BCC0"/>
+      <stop offset="100%" stop-color="#7E8286"/>
+    </linearGradient>
+    <radialGradient id="sh29" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="150" cy="452" rx="56" ry="15" fill="url(#sh29)"/>
+  <path d="M116 110 Q116 98 150 98 Q184 98 184 110 L184 416
+      Q184 428 150 428 Q116 428 116 416 Z"
+      fill="url(#g29)" stroke="#000" stroke-width="1.5" stroke-opacity=".5"/>
+      <ellipse cx="150" cy="110" rx="34" ry="10" fill="url(#pr29)"/>
+      <ellipse cx="150" cy="110" rx="27" ry="6" fill="#7E8286"/><path d="M128 146 Q120 273.0 124 400" stroke="#fff" stroke-opacity=".22" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="119.0" y="210" width="62" height="86" fill="#D8DADC"/>
+    <rect x="119.0" y="210" width="62" height="86" fill="url(#lb29)"/>
+    <rect x="119.0" y="210" width="62" height="86" fill="none" stroke="url(#au29)" stroke-width="2"/>
+    <rect x="124.0" y="215" width="52" height="76" fill="none" stroke="url(#au29)" stroke-width=".7" opacity=".6"/>
+    <path d="M150 240.0 L157 249.0 L150 258.0 L143 249.0 Z" fill="url(#au29)"/>
+    <path d="M132.0 249.0 L137 249.0 M163 249.0 L168.0 249.0" stroke="url(#au29)" stroke-width="1" opacity=".85"/>
+    <text x="150" y="275.0" text-anchor="middle" fill="#12100E" font-family="Helvetica,Arial,sans-serif" font-size="7.5" letter-spacing="1.8">ENERGÉTICO</text>
+    <text x="150" y="287" text-anchor="middle" fill="#C9A96A" font-family="Helvetica,Arial,sans-serif" font-size="6" letter-spacing="1.4" opacity=".85">ADEGA DO FRANCO</text>
+</svg>

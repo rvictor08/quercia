@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 480" width="300" height="480" role="img" aria-label="CERVEJA">
+
+  <defs>
+    <linearGradient id="g10" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#04240F" stop-opacity=".95"/>
+      <stop offset="18%" stop-color="#2F9E52" stop-opacity=".85"/>
+      <stop offset="45%" stop-color="#0E5E2A"/>
+      <stop offset="78%" stop-color="#04240F" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lb10" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity=".35"/>
+      <stop offset="35%" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="au10" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2DDAA"/>
+      <stop offset="50%" stop-color="#C9A96A"/>
+      <stop offset="100%" stop-color="#8A6A3F"/>
+    </linearGradient>
+    <linearGradient id="pr10" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7E8286"/>
+      <stop offset="30%" stop-color="#E8EAEC"/>
+      <stop offset="60%" stop-color="#B9BCC0"/>
+      <stop offset="100%" stop-color="#7E8286"/>
+    </linearGradient>
+    <radialGradient id="sh10" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="150" cy="452" rx="68" ry="15" fill="url(#sh10)"/>
+  <path d="M132 208 L132 96 Q132 78 138 70 L140 54 L160 54 L162 70
+      Q168 78 168 96 L168 208 Q196 222 198 262 L198 406 Q198 426 176 426
+      L124 426 Q102 426 102 406 L102 262 Q104 222 132 208 Z"
+      fill="url(#g10)" stroke="#000" stroke-width="1.5" stroke-opacity=".5"/>
+      <rect x="134" y="46" width="32" height="14" fill="url(#pr10)"/>
+      <rect x="132" y="56" width="36" height="5" fill="#7E8286"/><path d="M126 250 Q118 315.0 118 380" stroke="#fff" stroke-opacity=".22" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <rect x="108.0" y="290" width="84" height="90" fill="#0A6B30"/>
+    <rect x="108.0" y="290" width="84" height="90" fill="url(#lb10)"/>
+    <rect x="108.0" y="290" width="84" height="90" fill="none" stroke="url(#au10)" stroke-width="2"/>
+    <rect x="113.0" y="295" width="74" height="80" fill="none" stroke="url(#au10)" stroke-width=".7" opacity=".6"/>
+    <path d="M150 322.0 L157 331.0 L150 340.0 L143 331.0 Z" fill="url(#au10)"/>
+    <path d="M121.0 331.0 L137 331.0 M163 331.0 L179.0 331.0" stroke="url(#au10)" stroke-width="1" opacity=".85"/>
+    <text x="150" y="357.0" text-anchor="middle" fill="#F2F0EA" font-family="Helvetica,Arial,sans-serif" font-size="7.5" letter-spacing="1.8">CERVEJA</text>
+    <text x="150" y="371" text-anchor="middle" fill="#C9A96A" font-family="Helvetica,Arial,sans-serif" font-size="6" letter-spacing="1.4" opacity=".85">ADEGA DO FRANCO</text>
+</svg>

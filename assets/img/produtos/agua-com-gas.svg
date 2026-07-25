@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 480" width="300" height="480" role="img" aria-label="COM GÁS">
+
+  <defs>
+    <linearGradient id="g50" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9EC2D2" stop-opacity=".95"/>
+      <stop offset="18%" stop-color="#F6FDFF" stop-opacity=".85"/>
+      <stop offset="45%" stop-color="#DCEEF6"/>
+      <stop offset="78%" stop-color="#9EC2D2" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lb50" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity=".35"/>
+      <stop offset="35%" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="au50" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2DDAA"/>
+      <stop offset="50%" stop-color="#C9A96A"/>
+      <stop offset="100%" stop-color="#8A6A3F"/>
+    </linearGradient>
+    <linearGradient id="pr50" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7E8286"/>
+      <stop offset="30%" stop-color="#E8EAEC"/>
+      <stop offset="60%" stop-color="#B9BCC0"/>
+      <stop offset="100%" stop-color="#7E8286"/>
+    </linearGradient>
+    <radialGradient id="sh50" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="150" cy="452" rx="72" ry="15" fill="url(#sh50)"/>
+  <path d="M130 168 L130 112 Q130 104 136 102 L136 84 L164 84 L164 102
+      Q170 104 170 112 L170 168 Q198 190 200 236 L200 400
+      Q200 424 178 424 L122 424 Q100 424 100 400 L100 236 Q102 190 130 168 Z"
+      fill="url(#g50)" stroke="#000" stroke-width="1.5" stroke-opacity=".5"/>
+      <path d="M102 246 L198 246 M102 268 L198 268" stroke="#000" stroke-opacity=".24" stroke-width="3"/><path d="M124 206 Q116 295.0 118 384" stroke="#fff" stroke-opacity=".22" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <rect x="108.0" y="282" width="84" height="90" fill="#1F6E92"/>
+    <rect x="108.0" y="282" width="84" height="90" fill="url(#lb50)"/>
+    <rect x="108.0" y="282" width="84" height="90" fill="none" stroke="url(#au50)" stroke-width="2"/>
+    <rect x="113.0" y="287" width="74" height="80" fill="none" stroke="url(#au50)" stroke-width=".7" opacity=".6"/>
+    <path d="M150 314.0 L157 323.0 L150 332.0 L143 323.0 Z" fill="url(#au50)"/>
+    <path d="M121.0 323.0 L137 323.0 M163 323.0 L179.0 323.0" stroke="url(#au50)" stroke-width="1" opacity=".85"/>
+    <text x="150" y="349.0" text-anchor="middle" fill="#F2F0EA" font-family="Helvetica,Arial,sans-serif" font-size="7.5" letter-spacing="1.8">COM GÁS</text>
+    <text x="150" y="363" text-anchor="middle" fill="#C9A96A" font-family="Helvetica,Arial,sans-serif" font-size="6" letter-spacing="1.4" opacity=".85">ADEGA DO FRANCO</text>
+</svg>

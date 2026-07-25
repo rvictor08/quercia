@@ -1,0 +1,14 @@
+Coloque aqui o vídeo do topo do site, com o nome:
+
+    adega.mp4
+
+Recomendações:
+  - 1920x1080 (Full HD), na horizontal
+  - 10 a 20 segundos, em loop
+  - SEM ÁUDIO (o navegador bloqueia autoplay com som)
+  - abaixo de 5 MB, para não pesar o carregamento
+
+Depois abra o index.html, procure o comentário "TROCAR PELO VÍDEO REAL"
+e remova as marcas <!-- e --> que envolvem o bloco <video>.
+
+Enquanto não houver vídeo, o topo usa a animação em CSS que já vem pronta.

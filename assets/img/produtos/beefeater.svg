@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 480" width="300" height="480" role="img" aria-label="GIN">
+
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8FA6B4" stop-opacity=".95"/>
+      <stop offset="18%" stop-color="#F4FAFF" stop-opacity=".85"/>
+      <stop offset="45%" stop-color="#D8E4EC"/>
+      <stop offset="78%" stop-color="#8FA6B4" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lb5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity=".35"/>
+      <stop offset="35%" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="au5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2DDAA"/>
+      <stop offset="50%" stop-color="#C9A96A"/>
+      <stop offset="100%" stop-color="#8A6A3F"/>
+    </linearGradient>
+    <linearGradient id="pr5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7E8286"/>
+      <stop offset="30%" stop-color="#E8EAEC"/>
+      <stop offset="60%" stop-color="#B9BCC0"/>
+      <stop offset="100%" stop-color="#7E8286"/>
+    </linearGradient>
+    <radialGradient id="sh5" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="150" cy="452" rx="84" ry="15" fill="url(#sh5)"/>
+  <path d="M118 150 L118 100 Q118 92 124 88 L126 66 L174 66 L176 88
+      Q182 92 182 100 L182 150 Q212 172 214 214 L214 398 Q214 424 190 424
+      L110 424 Q86 424 86 398 L86 214 Q88 172 118 150 Z"
+      fill="url(#g5)" stroke="#000" stroke-width="1.5" stroke-opacity=".5"/><path d="M114 190 Q106 285.0 108 380" stroke="#fff" stroke-opacity=".22" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <rect x="126.0" y="66" width="48" height="22" fill="url(#au5)"/><rect x="126.0" y="66" width="48" height="22" fill="url(#lb5)"/><rect x="124.0" y="83" width="52" height="5" fill="#8A6A3F"/>
+  <rect x="96.0" y="246" width="108" height="100" fill="#123C6E"/>
+    <rect x="96.0" y="246" width="108" height="100" fill="url(#lb5)"/>
+    <rect x="96.0" y="246" width="108" height="100" fill="none" stroke="url(#au5)" stroke-width="2"/>
+    <rect x="101.0" y="251" width="98" height="90" fill="none" stroke="url(#au5)" stroke-width=".7" opacity=".6"/>
+    <path d="M150 283.0 L157 292.0 L150 301.0 L143 292.0 Z" fill="url(#au5)"/>
+    <path d="M109.0 292.0 L137 292.0 M163 292.0 L191.0 292.0" stroke="url(#au5)" stroke-width="1" opacity=".85"/>
+    <text x="150" y="318.0" text-anchor="middle" fill="#F2F0EA" font-family="Helvetica,Arial,sans-serif" font-size="9" letter-spacing="2.8">GIN</text>
+    <text x="150" y="337" text-anchor="middle" fill="#C9A96A" font-family="Helvetica,Arial,sans-serif" font-size="6" letter-spacing="1.4" opacity=".85">ADEGA DO FRANCO</text>
+</svg>

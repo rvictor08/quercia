@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 480" width="300" height="480" role="img" aria-label="WHISKY">
+
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#301708" stop-opacity=".95"/>
+      <stop offset="18%" stop-color="#C87A33" stop-opacity=".85"/>
+      <stop offset="45%" stop-color="#8C4A18"/>
+      <stop offset="78%" stop-color="#301708" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lb1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity=".35"/>
+      <stop offset="35%" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="au1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2DDAA"/>
+      <stop offset="50%" stop-color="#C9A96A"/>
+      <stop offset="100%" stop-color="#8A6A3F"/>
+    </linearGradient>
+    <linearGradient id="pr1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7E8286"/>
+      <stop offset="30%" stop-color="#E8EAEC"/>
+      <stop offset="60%" stop-color="#B9BCC0"/>
+      <stop offset="100%" stop-color="#7E8286"/>
+    </linearGradient>
+    <radialGradient id="sh1" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="150" cy="452" rx="86" ry="15" fill="url(#sh1)"/>
+  <path d="M112 148 L112 120 Q112 112 118 108 L120 92 L180 92 L182 108
+      Q188 112 188 120 L188 148 Q214 162 216 200 L216 400 Q216 424 194 424
+      L106 424 Q84 424 84 400 L84 200 Q86 162 112 148 Z"
+      fill="url(#g1)" stroke="#000" stroke-width="1.5" stroke-opacity=".5"/><path d="M112 176 Q104 278.0 106 380" stroke="#fff" stroke-opacity=".22" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <rect x="126.0" y="92" width="48" height="20" fill="url(#au1)"/><rect x="126.0" y="92" width="48" height="20" fill="url(#lb1)"/><rect x="124.0" y="107" width="52" height="5" fill="#8A6A3F"/>
+  <rect x="94.0" y="236" width="112" height="104" fill="#8E1B1B"/>
+    <rect x="94.0" y="236" width="112" height="104" fill="url(#lb1)"/>
+    <rect x="94.0" y="236" width="112" height="104" fill="none" stroke="url(#au1)" stroke-width="2"/>
+    <rect x="99.0" y="241" width="102" height="94" fill="none" stroke="url(#au1)" stroke-width=".7" opacity=".6"/>
+    <path d="M150 275.0 L157 284.0 L150 293.0 L143 284.0 Z" fill="url(#au1)"/>
+    <path d="M107.0 284.0 L137 284.0 M163 284.0 L193.0 284.0" stroke="url(#au1)" stroke-width="1" opacity=".85"/>
+    <text x="150" y="310.0" text-anchor="middle" fill="#F2F0EA" font-family="Helvetica,Arial,sans-serif" font-size="9" letter-spacing="2.8">WHISKY</text>
+    <text x="150" y="331" text-anchor="middle" fill="#C9A96A" font-family="Helvetica,Arial,sans-serif" font-size="6" letter-spacing="1.4" opacity=".85">ADEGA DO FRANCO</text>
+</svg>

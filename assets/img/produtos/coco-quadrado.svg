@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 480" width="300" height="480" role="img" aria-label="ÁGUA DE COCO">
+
+  <defs>
+    <linearGradient id="g53" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A8A498" stop-opacity=".95"/>
+      <stop offset="18%" stop-color="#FAF8F0" stop-opacity=".85"/>
+      <stop offset="45%" stop-color="#E8E4D8"/>
+      <stop offset="78%" stop-color="#A8A498" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lb53" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity=".35"/>
+      <stop offset="35%" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="au53" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2DDAA"/>
+      <stop offset="50%" stop-color="#C9A96A"/>
+      <stop offset="100%" stop-color="#8A6A3F"/>
+    </linearGradient>
+    <linearGradient id="pr53" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7E8286"/>
+      <stop offset="30%" stop-color="#E8EAEC"/>
+      <stop offset="60%" stop-color="#B9BCC0"/>
+      <stop offset="100%" stop-color="#7E8286"/>
+    </linearGradient>
+    <radialGradient id="sh53" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="150" cy="452" rx="82" ry="15" fill="url(#sh53)"/>
+  <path d="M92 138 Q88 122 104 118 L196 118 Q212 122 208 138
+      L216 402 Q218 424 196 426 L104 426 Q82 424 84 402 Z"
+      fill="url(#g53)" stroke="#000" stroke-width="1.5" stroke-opacity=".45"/>
+      <path d="M104 118 L118 96 L182 96 L196 118" fill="url(#g53)" opacity=".8"
+      stroke="#000" stroke-width="1.2" stroke-opacity=".4"/>
+      <path d="M122 168 l16 16 -16 16 -16-16 Z M186 214 l14 14 -14 14 -14-14 Z
+               M112 300 l13 13 -13 13 -13-13 Z M190 340 l12 12 -12 12 -12-12 Z"
+      fill="#fff" fill-opacity=".18"/><path d="M108 176 Q100 286.0 100 396" stroke="#fff" stroke-opacity=".16" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <rect x="102.0" y="248" width="96" height="96" fill="#1E7A4A"/>
+    <rect x="102.0" y="248" width="96" height="96" fill="url(#lb53)"/>
+    <rect x="102.0" y="248" width="96" height="96" fill="none" stroke="url(#au53)" stroke-width="2"/>
+    <rect x="107.0" y="253" width="86" height="86" fill="none" stroke="url(#au53)" stroke-width=".7" opacity=".6"/>
+    <path d="M150 283.0 L157 292.0 L150 301.0 L143 292.0 Z" fill="url(#au53)"/>
+    <path d="M115.0 292.0 L137 292.0 M163 292.0 L185.0 292.0" stroke="url(#au53)" stroke-width="1" opacity=".85"/>
+    <text x="150" y="318.0" text-anchor="middle" fill="#F2F0EA" font-family="Helvetica,Arial,sans-serif" font-size="9" letter-spacing="2.8">ÁGUA DE COCO</text>
+    <text x="150" y="335" text-anchor="middle" fill="#C9A96A" font-family="Helvetica,Arial,sans-serif" font-size="6" letter-spacing="1.4" opacity=".85">ADEGA DO FRANCO</text>
+</svg>

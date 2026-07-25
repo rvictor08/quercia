@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 480" width="300" height="480" role="img" aria-label="SUCO">
+
+  <defs>
+    <linearGradient id="g46" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2A0A36" stop-opacity=".95"/>
+      <stop offset="18%" stop-color="#9A50B0" stop-opacity=".85"/>
+      <stop offset="45%" stop-color="#5E2470"/>
+      <stop offset="78%" stop-color="#2A0A36" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="lb46" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity=".35"/>
+      <stop offset="35%" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".35"/>
+    </linearGradient>
+    <linearGradient id="au46" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2DDAA"/>
+      <stop offset="50%" stop-color="#C9A96A"/>
+      <stop offset="100%" stop-color="#8A6A3F"/>
+    </linearGradient>
+    <linearGradient id="pr46" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7E8286"/>
+      <stop offset="30%" stop-color="#E8EAEC"/>
+      <stop offset="60%" stop-color="#B9BCC0"/>
+      <stop offset="100%" stop-color="#7E8286"/>
+    </linearGradient>
+    <radialGradient id="sh46" cx=".5" cy=".5" r=".5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="150" cy="452" rx="62" ry="15" fill="url(#sh46)"/>
+  <path d="M100 132 L184 132 L184 424 L100 424 Z" fill="url(#g46)"/>
+      <path d="M184 132 L206 116 L206 408 L184 424 Z" fill="#000" fill-opacity=".42"/>
+      <path d="M100 132 L122 116 L206 116 L184 132 Z" fill="#fff" fill-opacity=".10"/>
+      <rect x="100" y="132" width="84" height="292" fill="none" stroke="#000" stroke-width="1.4" stroke-opacity=".45"/>
+      <path d="M100 132 L122 116 L206 116 L184 132 Z" fill="none" stroke="#000" stroke-width="1.2" stroke-opacity=".4"/>
+      <rect x="196" y="72" width="5" height="50" fill="#7E8286"/>
+      <rect x="194" y="66" width="16" height="7" fill="#B9BCC0"/><path d="M112 168 Q104 282.0 108 396" stroke="#fff" stroke-opacity=".14" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <rect x="115.0" y="236" width="70" height="92" fill="#6E2C82"/>
+    <rect x="115.0" y="236" width="70" height="92" fill="url(#lb46)"/>
+    <rect x="115.0" y="236" width="70" height="92" fill="none" stroke="url(#au46)" stroke-width="2"/>
+    <rect x="120.0" y="241" width="60" height="82" fill="none" stroke="url(#au46)" stroke-width=".7" opacity=".6"/>
+    <path d="M150 269.0 L157 278.0 L150 287.0 L143 278.0 Z" fill="url(#au46)"/>
+    <path d="M128.0 278.0 L137 278.0 M163 278.0 L172.0 278.0" stroke="url(#au46)" stroke-width="1" opacity=".85"/>
+    <text x="150" y="304.0" text-anchor="middle" fill="#F2F0EA" font-family="Helvetica,Arial,sans-serif" font-size="7.5" letter-spacing="1.8">SUCO</text>
+    <text x="150" y="319" text-anchor="middle" fill="#C9A96A" font-family="Helvetica,Arial,sans-serif" font-size="6" letter-spacing="1.4" opacity=".85">ADEGA DO FRANCO</text>
+</svg>
